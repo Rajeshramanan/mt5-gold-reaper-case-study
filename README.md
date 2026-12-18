@@ -15,4 +15,8 @@ The main takeaway from this first pass: **a setting tells you what can be config
 2. **Independent implementation (up next):** Explain how I translated those hypotheses into MQL5 rules for setup selection, pending orders, and position management.
 3. **Side-by-side validation (later):** Use matched MT5 Strategy Tester runs to compare the order lifecycle and report the first meaningful difference.
 
-This is a documentation-only engineering case study. It does not include source code, compiled EAs, preset files, account details, or claims about trading returns.
+This is a documentation-only engineering case study. It does not include source code, compiled EAs, preset files, account details, or claims about live trading returns.
+
+### Reference evidence
+
+[Two historical Gold Reaper backtests](evidence/historical-backtests.md) show why I’m comparing drawdown and order behavior, not just net profit. They are not replica results.
